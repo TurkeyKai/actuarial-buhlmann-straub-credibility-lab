@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "actuarial-buhlmann-straub-credibility-lab"
+version = "0.1.0"
+description = "Zero-dependency Actuarial Empirical Bayes Buhlmann-Straub & Limited Fluctuation Credibility Pricing Engine."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Kai Teng (TurkeyKai)" }]
+dependencies = []
+
+[project.scripts]
+actuarial-buhlmann-straub-credibility-lab = "credibility_lab.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
